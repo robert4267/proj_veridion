@@ -1,4 +1,4 @@
-# Se poate construi un set de date cu numerele de TVA ale firmelor din UK, din web-ul deschis?
+# Se poate construi un set de date cu numerele de TVA ale firmelor din UK, din open web?
 
 Toate cifrele măsurate de mai jos vin din `results/summary.json`, regenerat cu `python -m vatfind.run_all` (sau `make all`), sau dintr-un fișier din `experiments/`, citat lângă cifră. Excepțiile sunt marcate: cifrele din enunț (4,2 milioane de firme, 2,18 milioane de înregistrări de TVA, clientul cu 40.000 de furnizori) și presupunerile de cost din Partea 3. Intervalele sunt Wilson 95%. Eșantioanele sunt mici, așa că intervalele sunt late, și le dau ca atare.
 
