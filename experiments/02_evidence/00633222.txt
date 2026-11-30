@@ -1,0 +1,9 @@
+[crn] 00633222
+url: https://www.facultatieve-technologies.com/policies/company-registration-information
+fetched_utc: 2026-11-26T13:37:14Z
+excerpt: ...ve Technologies Limited, Moor Road, Leeds, West Yorkshire, LS10 2DD Company type: Private limited Company Incorporated on 22 July 1959 Company number 00633222 VAT number GB169285327 ‍ English English Français Español Deutsch Nederlands Italiano Products Products All Products All Products Humans Humans Anima...
+
+[vat] GB169285327
+url: https://www.facultatieve-technologies.com/policies/company-registration-information
+fetched_utc: 2026-11-26T13:37:14Z
+excerpt: ...logies Limited, Moor Road, Leeds, West Yorkshire, LS10 2DD Company type: Private limited Company Incorporated on 22 July 1959 Company number 00633222 VAT number GB169285327 ‍ English English Français Español Deutsch Nederlands Italiano Products Products All Products All Products Humans Humans Animals & Pets Animals & Pet...

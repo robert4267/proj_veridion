@@ -1,0 +1,17 @@
+.env
+data/*
+!data/.gitkeep
+# Tracked anyway (git add -f), because vatfind.run_all reads them and none holds
+# HMRC names or addresses: frame_a.meta.json, frame_b.meta.json,
+# env/ch_snapshot_profile.json, pilot/pass1_holdout.csv, pilot/pass2_chrome.jsonl,
+# cc/cc_probe_20261126T135813Z.jsonl, peppol/peppol_terms_check.json,
+# verify/hmrc_checks_public.csv
+# They do contain public Companies House names and postcodes and short quotes of
+# public company web pages (cc snippets).
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+context_pack/
+PREGATIRE_INTERVIU.md

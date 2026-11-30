@@ -1,0 +1,8 @@
+frame,crn,name,vrn_as_shown,vrn_normalised,checksum_scheme_unverified_weights,evidence_url,evidence_snippet_file,hmrc_result,same_entity
+A,12224720,ONIT LOGISTICS GROUP LIMITED,GB 332459015,332459015,mod9755,https://www.onitlogistics.com/,experiments/02_evidence/12224720.txt,valid,y
+B,10999594,HANDRAIL SAFETY SYSTEMS LTD,311 0698 35,311069835,mod9755,https://handrailsafetysystems.co.uk/,experiments/02_evidence/10999594.txt,valid,y
+A,02081369,DELL CORPORATION LIMITED,GB 804 9468 11,804946811,mod97,https://www.dell.com/support/contents/en-gb/article/contact-information/customer-support/dell-vendor-info?lwp=rt,experiments/02_evidence/02081369.txt,valid,n
+A,09943705,MEMNON ARCHIVING SERVICES LIMITED,GB255 2229 16,255222916,mod9755,https://memnon.com/website-terms/,experiments/02_evidence/09943705.txt,valid,y
+A,12944555,MEDIC MIND LTD,GB 372 4477 80,372447780,mod9755,https://www.medicmind.co.uk/,experiments/02_evidence/12944555.txt,valid,y
+A,02385625,FUELCARE LIMITED,GB551510280,551510280,mod97,https://www.fuelcare.com/,experiments/02_evidence/02385625.txt,valid,y
+A,00633222,FACULTATIEVE TECHNOLOGIES LIMITED,GB169285327,169285327,mod97,https://www.facultatieve-technologies.com/policies/company-registration-information,experiments/02_evidence/00633222.txt,valid,y
